@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Spaces | Premium Interior Design</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: 'Helvetica Neue', sans-serif;
+        }
+        .navbar {
+            background-color: #0a0a0a !important;
+        }
+        .text-gold {
+            color: #d4af37; /* Luxury Gold Color */
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(18, 18, 18, 1)), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200') center/cover;
+            padding: 150px 0 100px 0;
+        }
+        .portfolio-img {
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .portfolio-img:hover {
+            transform: scale(1.02);
+        }
+        .btn-gold {
+            background-color: #d4af37;
+            color: #000;
+            border: none;
+        }
+        .btn-gold:hover {
+            background-color: #b5952f;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#"><span class="text-gold">Luxe</span> Spaces</a>
+            <div class="d-none d-lg-block">
+                <a href="#contact" class="btn btn-gold fw-bold px-4">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">Elevate Your Living Space</h1>
+            <p class="lead mb-5 text-light">Bespoke interior design for luxury residences and modern commercial spaces.</p>
+            <a href="#portfolio" class="btn btn-outline-light btn-lg px-5 py-3 text-uppercase tracking-wide">View Portfolio</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container my-5 py-5">
+        <div class="text-center mb-5">
+            <h6 class="text-gold text-uppercase fw-bold tracking-wide">Our Expertise</h6>
+            <h2 class="display-6 fw-bold">Curated Environments</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800" class="img-fluid portfolio-img w-100 mb-3 shadow" alt="Living Room">
+                <h4 class="fw-bold">Residential Design</h4>
+                <p class="text-muted">Transforming houses into personalized, luxury homes.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" class="img-fluid portfolio-img w-100 mb-3 shadow" alt="Office Space">
+                <h4 class="fw-bold">Commercial Spaces</h4>
+                <p class="text-muted">Modern, functional office layouts that inspire productivity.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800" class="img-fluid portfolio-img w-100 mb-3 shadow" alt="Custom Furniture">
+                <h4 class="fw-bold">Custom Furnishings</h4>
+                <p class="text-muted">Bespoke furniture tailored to fit your unique aesthetic.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-dark text-center py-5 border-top border-secondary">
+        <div class="container py-4">
+            <h2 class="fw-bold mb-3">Ready to transform your space?</h2>
+            <p class="text-muted mb-4">Message our lead designer directly to discuss your vision.</p>
+            <a href="#" class="btn btn-gold btn-lg fw-bold px-5 py-3">
+                💬 WhatsApp Us
+            </a>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
